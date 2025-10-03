@@ -16,4 +16,13 @@ snapshot-paths:
   - snapshots
 models:
   dbt_eqi_test:
-    +materialized: view
+    stg:
+      +schema: stg
+      +materialized: view
+    int:
+      +schema: int
+      +materialized: view
+    edw:
+      +schema: edw
+      +materialized: table
+
